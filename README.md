@@ -1,5 +1,7 @@
 # XHS Agent Skills
 
+[中文文档](README.zh-CN.md)
+
 Portable agent skill cluster for Xiaohongshu workflows powered by [`xiaohongshu-cli`](https://github.com/jackwener/xiaohongshu-cli).
 
 The cluster provides a thin suite router plus focused child skills for authenticated XHS research, comment intelligence, and image-note publishing. The source skills use plain `SKILL.md` directories so they can be installed into Codex, Claude Code, OpenCLI/OpenClaw-style runtimes, and other agents that support skill-style instructions.
