@@ -1,0 +1,4 @@
+interface:
+  display_name: "XHS Research"
+  short_description: "Research topics, notes, and user trends on XHS"
+  default_prompt: "Use $xhs-research to run search, feed, and topic analysis on Xiaohongshu and return structured insights."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "XHS Suite"
+  short_description: "Route Xiaohongshu workflows across the XHS skill cluster"
+  default_prompt: "Use $xhs-suite to coordinate Xiaohongshu research, comment analysis, drafting, and publishing through the XHS skill cluster."

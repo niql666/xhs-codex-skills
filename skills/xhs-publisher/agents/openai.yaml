@@ -1,0 +1,4 @@
+interface:
+  display_name: "XHS Publisher"
+  short_description: "Draft and publish image notes to Xiaohongshu"
+  default_prompt: "Use $xhs-publisher to draft a Xiaohongshu note, validate assets, and publish only after explicit confirmation."

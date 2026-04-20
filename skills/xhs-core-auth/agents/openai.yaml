@@ -1,0 +1,4 @@
+interface:
+  display_name: "XHS Core Auth"
+  short_description: "Authenticate and guard xhs CLI workflows"
+  default_prompt: "Use $xhs-core-auth to verify xhs authentication and handle login recovery before any XHS action."

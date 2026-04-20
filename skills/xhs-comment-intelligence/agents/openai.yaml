@@ -1,0 +1,4 @@
+interface:
+  display_name: "XHS Comment Intelligence"
+  short_description: "Analyze comments and derive actionable XHS insights"
+  default_prompt: "Use $xhs-comment-intelligence to fetch XHS comments and produce sentiment, pain-point, and reply recommendations."
