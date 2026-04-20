@@ -1,0 +1,58 @@
+{
+  "name": "xhs-agent-skills",
+  "version": "0.1.0",
+  "description": "Portable Xiaohongshu skill cluster for Codex, Claude Code, OpenCLI/OpenClaw-style runtimes, and generic SKILL.md agents.",
+  "license": "MIT",
+  "source_layout": "skills/*/SKILL.md",
+  "requires": {
+    "python": ">=3.10",
+    "binaries": ["xhs"],
+    "packages": ["xiaohongshu-cli"]
+  },
+  "skills": [
+    {
+      "name": "xhs-suite",
+      "path": "skills/xhs-suite",
+      "role": "router"
+    },
+    {
+      "name": "xhs-core-auth",
+      "path": "skills/xhs-core-auth",
+      "role": "auth"
+    },
+    {
+      "name": "xhs-research",
+      "path": "skills/xhs-research",
+      "role": "research"
+    },
+    {
+      "name": "xhs-comment-intelligence",
+      "path": "skills/xhs-comment-intelligence",
+      "role": "analysis"
+    },
+    {
+      "name": "xhs-publisher",
+      "path": "skills/xhs-publisher",
+      "role": "publisher",
+      "write_actions": true,
+      "requires_explicit_confirmation": true
+    }
+  ],
+  "platforms": {
+    "codex": {
+      "install": "./scripts/install.sh codex"
+    },
+    "claude_code": {
+      "install": "./scripts/install.sh claude"
+    },
+    "opencli": {
+      "install": "./scripts/install.sh opencli"
+    },
+    "openclaw": {
+      "install": "./scripts/install.sh openclaw"
+    },
+    "generic": {
+      "install": "./scripts/install.sh generic /path/to/skills"
+    }
+  }
+}
